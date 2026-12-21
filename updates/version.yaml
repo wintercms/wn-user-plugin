@@ -97,3 +97,6 @@
     - "Added the missing German translations for the required username and email validation messages."
     - "Widened the winter/wn-backend-module requirement from ~1.2.8 to ^1.2.8."
 "2.3.2": "Record the 2.3.1 changelog entry, which was missed when v2.3.1 was tagged and released."
+"2.4.0":
+    - "Added the scaffold:winter.user console command that generates demo users and groups."
+    - "Allow composer/installers ^2.4, which fixes the GHSA-cq4x-wmwc-7frq path traversal advisory that makes Composer block the 1.x versions."
